@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "826203829789",
+    "project_id": "exptra-the-app",
+    "storage_bucket": "exptra-the-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826203829789:android:b040d8da08636743ed38f4",
+        "android_client_info": {
+          "package_name": "com.example.exptra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDglx6yX2xgnZB4g3W_XhA0kFif9T-DID4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
